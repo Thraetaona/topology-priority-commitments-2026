@@ -1,0 +1,239 @@
+{
+  "schema": "opentimestamps-calendar-submission-receipt-v1",
+  "timestamp_utc": "2026-12-14T10:41:31Z",
+  "zero_plaintext_leakage": true,
+  "submitted_payload_type": "32-byte SHA-256 digest blinded with 16-byte CSPRNG nonce",
+  "results": [
+    {
+      "target": "PRIORITY_COMMITMENT_2026_12_14.json",
+      "target_sha256": "e36321570e1e5c8631829be0ba6eef46e75e95563e2490a7e8eb47db84e0ceb5",
+      "ots_file": "PRIORITY_COMMITMENT_2026_12_14.json.ots",
+      "ots_written": true,
+      "ots_size_bytes": 1072,
+      "ots_file_sha256": "4acc7adb111f7d218b6e5084956e1c90bc39aae1f714310c44b25be06883a4af",
+      "successful_calendars": 4,
+      "calendars": [
+        {
+          "calendar": "https://a.pool.opentimestamps.org/digest",
+          "status": "SUCCESS",
+          "response_bytes": 277
+        },
+        {
+          "calendar": "https://b.pool.opentimestamps.org/digest",
+          "status": "SUCCESS",
+          "response_bytes": 240
+        },
+        {
+          "calendar": "https://alice.btc.calendar.opentimestamps.org/digest",
+          "status": "SUCCESS",
+          "response_bytes": 242
+        },
+        {
+          "calendar": "https://finney.calendar.eternitywall.com/digest",
+          "status": "SUCCESS",
+          "response_bytes": 226
+        }
+      ],
+      "cli_upgrade_or_verify_cmd": "ots upgrade PRIORITY_COMMITMENT_2026_12_14.json.ots && ots verify PRIORITY_COMMITMENT_2026_12_14.json.ots",
+      "cli_fallback_stamp_cmd": "ots stamp --digest e36321570e1e5c8631829be0ba6eef46e75e95563e2490a7e8eb47db84e0ceb5"
+    },
+    {
+      "target": "PRIORITY_COMMITMENT_2026_12_14.md",
+      "target_sha256": "545cc4069e3b79047dbb97c91f4dfa26e43e800cca027c632fc04ed34133a155",
+      "ots_file": "PRIORITY_COMMITMENT_2026_12_14.md.ots",
+      "ots_written": true,
+      "ots_size_bytes": 932,
+      "ots_file_sha256": "aefb145ac988b86c1319f59abd248b51d9947185ecc76f10ec6261fbe5952f76",
+      "successful_calendars": 4,
+      "calendars": [
+        {
+          "calendar": "https://a.pool.opentimestamps.org/digest",
+          "status": "SUCCESS",
+          "response_bytes": 242
+        },
+        {
+          "calendar": "https://b.pool.opentimestamps.org/digest",
+          "status": "SUCCESS",
+          "response_bytes": 205
+        },
+        {
+          "calendar": "https://alice.btc.calendar.opentimestamps.org/digest",
+          "status": "SUCCESS",
+          "response_bytes": 207
+        },
+        {
+          "calendar": "https://finney.calendar.eternitywall.com/digest",
+          "status": "SUCCESS",
+          "response_bytes": 191
+        }
+      ],
+      "cli_upgrade_or_verify_cmd": "ots upgrade PRIORITY_COMMITMENT_2026_12_14.md.ots && ots verify PRIORITY_COMMITMENT_2026_12_14.md.ots",
+      "cli_fallback_stamp_cmd": "ots stamp --digest 545cc4069e3b79047dbb97c91f4dfa26e43e800cca027c632fc04ed34133a155"
+    },
+    {
+      "target": "salted_merkle_root_sha256",
+      "target_sha256": "e824800b796254944571f5d26e1629e1c6be966036b2f153c415efe6e0f40c62",
+      "ots_file": "salted_merkle_root.sha256.ots",
+      "ots_written": true,
+      "ots_size_bytes": 1072,
+      "ots_file_sha256": "ed70c6a97a86538c011cbdd47d5f6127da44168ebf09e156c5a716b4ad4354ad",
+      "successful_calendars": 4,
+      "calendars": [
+        {
+          "calendar": "https://a.pool.opentimestamps.org/digest",
+          "status": "SUCCESS",
+          "response_bytes": 207
+        },
+        {
+          "calendar": "https://b.pool.opentimestamps.org/digest",
+          "status": "SUCCESS",
+          "response_bytes": 310
+        },
+        {
+          "calendar": "https://alice.btc.calendar.opentimestamps.org/digest",
+          "status": "SUCCESS",
+          "response_bytes": 242
+        },
+        {
+          "calendar": "https://finney.calendar.eternitywall.com/digest",
+          "status": "SUCCESS",
+          "response_bytes": 226
+        }
+      ],
+      "cli_upgrade_or_verify_cmd": "ots upgrade salted_merkle_root.sha256.ots && ots verify salted_merkle_root.sha256.ots",
+      "cli_fallback_stamp_cmd": "ots stamp --digest e824800b796254944571f5d26e1629e1c6be966036b2f153c415efe6e0f40c62"
+    },
+    {
+      "target": "tier2_tar_gz_sha256",
+      "target_sha256": "1cf5d114ff61b64c5d915fcfeee05cdb1ae430cf2ace1a5a9686be6561373670",
+      "ots_file": "tier2_tar_gz.sha256.ots",
+      "ots_written": true,
+      "ots_size_bytes": 1072,
+      "ots_file_sha256": "65d7c8165ebbc02ae46ae28feb116c67c361ebb20e7a2dcca66868813a4cf872",
+      "successful_calendars": 4,
+      "calendars": [
+        {
+          "calendar": "https://a.pool.opentimestamps.org/digest",
+          "status": "SUCCESS",
+          "response_bytes": 277
+        },
+        {
+          "calendar": "https://b.pool.opentimestamps.org/digest",
+          "status": "SUCCESS",
+          "response_bytes": 310
+        },
+        {
+          "calendar": "https://alice.btc.calendar.opentimestamps.org/digest",
+          "status": "SUCCESS",
+          "response_bytes": 207
+        },
+        {
+          "calendar": "https://finney.calendar.eternitywall.com/digest",
+          "status": "SUCCESS",
+          "response_bytes": 191
+        }
+      ],
+      "cli_upgrade_or_verify_cmd": "ots upgrade tier2_tar_gz.sha256.ots && ots verify tier2_tar_gz.sha256.ots",
+      "cli_fallback_stamp_cmd": "ots stamp --digest 1cf5d114ff61b64c5d915fcfeee05cdb1ae430cf2ace1a5a9686be6561373670"
+    },
+    {
+      "target": "tier3_tar_gz_sha256",
+      "target_sha256": "b5d8d40d9a773e0aec70866d827fbd729b0c58caf112a7a3fc34c4f73512300d",
+      "ots_file": "tier3_tar_gz.sha256.ots",
+      "ots_written": true,
+      "ots_size_bytes": 897,
+      "ots_file_sha256": "0a20c74d03a7d8f4cc56abb1fba70b2b8e3e7c14f58d7e49fe7f94ec69ca107d",
+      "successful_calendars": 4,
+      "calendars": [
+        {
+          "calendar": "https://a.pool.opentimestamps.org/digest",
+          "status": "SUCCESS",
+          "response_bytes": 207
+        },
+        {
+          "calendar": "https://b.pool.opentimestamps.org/digest",
+          "status": "SUCCESS",
+          "response_bytes": 205
+        },
+        {
+          "calendar": "https://alice.btc.calendar.opentimestamps.org/digest",
+          "status": "SUCCESS",
+          "response_bytes": 172
+        },
+        {
+          "calendar": "https://finney.calendar.eternitywall.com/digest",
+          "status": "SUCCESS",
+          "response_bytes": 226
+        }
+      ],
+      "cli_upgrade_or_verify_cmd": "ots upgrade tier3_tar_gz.sha256.ots && ots verify tier3_tar_gz.sha256.ots",
+      "cli_fallback_stamp_cmd": "ots stamp --digest b5d8d40d9a773e0aec70866d827fbd729b0c58caf112a7a3fc34c4f73512300d"
+    },
+    {
+      "target": "tier2_aes256gcm_sha256",
+      "target_sha256": "754d2364993df15958fd09f64a898d27d3faee46e556f7078de4c24b90f67886",
+      "ots_file": "tier2_aes256gcm.sha256.ots",
+      "ots_written": true,
+      "ots_size_bytes": 897,
+      "ots_file_sha256": "719de1d413361a25b735a4382556130fa86e6764374b84e13a75e606d4a8e2b9",
+      "successful_calendars": 4,
+      "calendars": [
+        {
+          "calendar": "https://a.pool.opentimestamps.org/digest",
+          "status": "SUCCESS",
+          "response_bytes": 172
+        },
+        {
+          "calendar": "https://b.pool.opentimestamps.org/digest",
+          "status": "SUCCESS",
+          "response_bytes": 240
+        },
+        {
+          "calendar": "https://alice.btc.calendar.opentimestamps.org/digest",
+          "status": "SUCCESS",
+          "response_bytes": 207
+        },
+        {
+          "calendar": "https://finney.calendar.eternitywall.com/digest",
+          "status": "SUCCESS",
+          "response_bytes": 191
+        }
+      ],
+      "cli_upgrade_or_verify_cmd": "ots upgrade tier2_aes256gcm.sha256.ots && ots verify tier2_aes256gcm.sha256.ots",
+      "cli_fallback_stamp_cmd": "ots stamp --digest 754d2364993df15958fd09f64a898d27d3faee46e556f7078de4c24b90f67886"
+    },
+    {
+      "target": "tier3_aes256gcm_sha256",
+      "target_sha256": "bf9ad3dc7afbb0ce232043d73b11bf8e16ba30c12d0b68973012a2eb57c1cf19",
+      "ots_file": "tier3_aes256gcm.sha256.ots",
+      "ots_written": true,
+      "ots_size_bytes": 932,
+      "ots_file_sha256": "83aa419ab8800f4e77505fb3d9e2b119f3ec03e6619463ea888941d3ba036f4f",
+      "successful_calendars": 4,
+      "calendars": [
+        {
+          "calendar": "https://a.pool.opentimestamps.org/digest",
+          "status": "SUCCESS",
+          "response_bytes": 242
+        },
+        {
+          "calendar": "https://b.pool.opentimestamps.org/digest",
+          "status": "SUCCESS",
+          "response_bytes": 205
+        },
+        {
+          "calendar": "https://alice.btc.calendar.opentimestamps.org/digest",
+          "status": "SUCCESS",
+          "response_bytes": 172
+        },
+        {
+          "calendar": "https://finney.calendar.eternitywall.com/digest",
+          "status": "SUCCESS",
+          "response_bytes": 226
+        }
+      ],
+      "cli_upgrade_or_verify_cmd": "ots upgrade tier3_aes256gcm.sha256.ots && ots verify tier3_aes256gcm.sha256.ots",
+      "cli_fallback_stamp_cmd": "ots stamp --digest bf9ad3dc7afbb0ce232043d73b11bf8e16ba30c12d0b68973012a2eb57c1cf19"
+    }
+  ]
+}

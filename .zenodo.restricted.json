@@ -1,0 +1,21 @@
+{
+  "upload_type": "dataset",
+  "publication_date": "2026-12-14",
+  "title": "Encrypted Cryptographic Priority Deposit \u2014 Low-Dimensional Topology Tiers 2 & 3 (2026-12-14)",
+  "creators": [
+    {
+      "name": "Memarzanjany, Fereydoun",
+      "affiliation": "Department of Electrical Engineering, Colorado School of Mines"
+    }
+  ],
+  "description": "NIST AES-256-GCM authenticated encrypted priority archives anchored to Salted Selective-Disclosure Merkle Root e824800b796254944571f5d26e1629e1c6be966036b2f153c415efe6e0f40c62 (UTC 2026-12-14). Decryption keys and per-leaf 256-bit Merkle salts are held offline by the authors and will be released upon publication or embargo expiration.",
+  "access_right": "restricted",
+  "access_conditions": "Encrypted priority-commitment archive; decryption keys released upon preprint publication.",
+  "keywords": [
+    "low-dimensional topology",
+    "cryptographic priority commitment",
+    "AES-256-GCM",
+    "Merkle commitment",
+    "OpenTimestamps"
+  ]
+}
